@@ -25,4 +25,4 @@ To resolve this error run 'source /opt/ros/humble/setup.bash' to source the dire
 
 One of the issues we have encountered is BADGER doing 360s or having no control over his motors. This is probably due to a mismatch of encoder to motor. Meaning that since we have two motors, Encoder1 is wired up to motor2 on the Roboclaw and vise versa. This can be solved by switching Voltage/Ground of M1 with M2. Follow the following diagram incase of further issues
 
-![m_controller_back](uploads/2f49dd7eb90eace0027fe4d08e12830b/m_controller_back.png)
+![Screenshot from 2024-11-19 11-37-53](https://github.com/user-attachments/assets/901f58fb-b0c5-49a9-8ce6-2b5d73302dce)
