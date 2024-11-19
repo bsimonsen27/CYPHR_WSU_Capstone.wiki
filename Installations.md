@@ -39,7 +39,6 @@ Below is a list of the domains already being used. Please ensure that you use a 
 | CyPhR  | Ryan     | 10       |
 | CyPhR  | Nate     | 76       |
 | CyPhR  | PI       | NA       |
-| DOG    | Karlie   | 69       |
 | DOG    | DOG      | 24       |
 | DOG    | DOG      | 42       |
 
