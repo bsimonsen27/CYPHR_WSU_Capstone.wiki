@@ -16,7 +16,8 @@ There are two processes being run related to Gazebo. The second command is what 
 
 When trying to run 'colcon build --symlink-install' you may encounter the following error:
 
-![build_err](uploads/3077b093d8a83175a5cdc44369d42c68/build_err.png)
+
+![Screenshot from 2024-11-19 11-37-16](https://github.com/user-attachments/assets/dfffd8f0-c951-4593-9c06-7f92282819da)
 
 To resolve this error run 'source /opt/ros/humble/setup.bash' to source the directory. You should now be able to build successfully. This command is used in Linux environments to configure the shell to include the settings and environment variables required by a specific software package—in this case, ROS2 Humble. 
 
