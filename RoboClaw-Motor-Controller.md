@@ -12,7 +12,7 @@ We will be using the USB Control mode. The RoboClaw will need to be in packet se
 
 Below is a snapshot from the user manual that outlines how to set up the mode using the buttons:
 
-![mode_setup](https://github.com/user-attachments/assets/f99862ef-7d49-4776-97a1-fcb5253d1c71)
+<img src="https://github.com/username/repository/wiki/image-name.png" alt="My Image" width="300">
 
 As previously stated, we will be setting the motor controller up in packet serial mode and using the first address 0x80.
 
