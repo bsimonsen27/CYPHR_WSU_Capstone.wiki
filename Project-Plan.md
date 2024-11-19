@@ -17,4 +17,6 @@
 
 
 ## Gantt Chart
-![Gantt Chart](uploads/8bfc9ebfe22cbc9a0bfeb693800763fa/gantt_chart.png)
+![Gantt Chart](https://github.com/user-attachments/assets/c72ef87c-6541-4a82-9156-6f8ed23a9340)
+
+![Gantt Chart]
