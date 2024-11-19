@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Synopsis
 
 The [RoboClaw 2x7A Motor Controller](/https://www.basicmicro.com/Roboclaw-2x7A-Motor-Controller_p_55.html) will be used for assisting with motor control for this project. This controller has been selected due to its availability at the launchpad. There were already a couple of these controllers in stock and not being used so we decided to use them instead of ordering new ones and waiting for them to arrive. From research conducted, this controller meets the needs of this project with its capability to control two brushed DC Motors at 7.5 Amps. It offers multiple modes for controlling including compatibility with microcontrollers such as the Raspberry Pi. 
